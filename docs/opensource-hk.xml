@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Open Source Hong Kong</title><subtitle>Monitor website changes, delivered as RSS · Updated daily</subtitle><link href="https://mc-marcocheng.github.io/site-to-rss/opensource-hk.xml" rel="self" type="application/atom+xml" /><link href="https://mc-marcocheng.github.io/site-to-rss" rel="alternate" type="text/html" /><id>https://mc-marcocheng.github.io/site-to-rss/opensource-hk.xml</id><updated>2026-11-25T07:19:18Z</updated><generator>rss-aggregator</generator><author><name>RSS Bot</name></author><entry><title>OSHK Dec Meetup 2026 – Building AI Agents in Practice</title><link href="https://opensource.hk/oshk-dec-meetup-2026-building-ai-agents-in-practice/" rel="alternate" type="text/html" /><id>opensource-hk-1285490386b720e8</id><updated>2026-11-25T07:19:18Z</updated><summary type="text">Let’s bring the open-source community together to wrap up 2026 with an evening of sharing, conversations, and connections.</summary><content type="html">
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Open Source Hong Kong</title><subtitle>Monitor website changes, delivered as RSS · Updated daily</subtitle><link href="https://mc-marcocheng.github.io/site-to-rss/opensource-hk.xml" rel="self" type="application/atom+xml" /><link href="https://mc-marcocheng.github.io/site-to-rss" rel="alternate" type="text/html" /><id>https://mc-marcocheng.github.io/site-to-rss/opensource-hk.xml</id><updated>2026-12-15T06:16:37Z</updated><generator>rss-aggregator</generator><author><name>RSS Bot</name></author><entry><title>Announcement Regarding Code of Conduct (CoC) Violations by Attendees at This Month’s Meetup</title><link href="https://opensource.hk/202612-coc-incident-en/" rel="alternate" type="text/html" /><id>opensource-hk-9ff05b699abe7fac</id><updated>2026-12-15T06:16:37Z</updated><summary type="text">On December 9, 2026, I received complaints from two members (hereinafter referred to as the “Complainants”) alleging that certain attendees had violated the Code of Conduct (CoC) during the OSHK Meetup held on the evening of December 4. According to the complaints, in addition to registering on Meetup.com to reserve a spot, attendees were required […]</summary><content type="html">
+&lt;p class="wp-block-paragraph"&gt;On December 9, 2026, I received complaints from two members (hereinafter referred to as the &amp;#8220;Complainants&amp;#8221;) alleging that certain attendees had violated the Code of Conduct (CoC) during the OSHK Meetup held on the evening of December 4.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;According to the complaints, in addition to registering on &lt;a href="http://meetup.com/"&gt;Meetup.com&lt;/a&gt; to reserve a spot, attendees were required by the venue to fill out a Google Form for venue security screening. This requirement was clearly stated on the event page and in related promotional materials. While other attendees had also not completed the form beforehand, they willingly filled it out on-site upon being reminded. However, the Complainants noticed that a few attendees appeared reluctant to cooperate when asked to complete the form. Subsequently, the Complainants observed that some of them did not attend the speakers&amp;#8217; sharing sessions and only consumed the sponsored free food. One of them even arrived near the end of the event, ate pizza, and left immediately afterward.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Upon reviewing the relevant information, I found that the registration details provided by these four attendees were overly brief, giving reasonable grounds to suspect that the information was not genuine. Furthermore, one of the attendees used someone else’s photo for their Meetup profile picture—a photo belonging to a Taiwanese open-source community contributor whom I know personally.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;I believe that the behavior of these four attendees violates one of the &amp;#8220;Examples of unacceptable behavior&amp;#8221; outlined in our Code of Conduct: &lt;em&gt;&amp;#8220;Other conduct which could reasonably be considered inappropriate in a professional setting.&amp;#8221;&lt;/em&gt; Participating in the event under a false identity and engaging in behavior inconsistent with the purpose of the event may compromise the personal safety of other attendees. Moreover, by taking up limited spots, they deprived other genuinely interested participants of the opportunity to gain new knowledge. In fact, on the day of the event, individuals on the waitlist inquired about attending, but we had to turn them away because the event was at full capacity.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;In accordance with the Code of Conduct, I have decided to impose a 2-year temporary ban on these four individuals, effective immediately, prohibiting them from participating in any physical or online OSHK events to ensure the safety of other attendees. On the same day, I notified these four individuals of the decision via Meetup direct message and email. If they wish to appeal, they may contact me by email within 14 days.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;That same day, I also reported the incident to Meetup.com regarding the attendee using someone else&amp;#8217;s photo and falsifying their identity, and I notified the Taiwanese open-source community contributor as well. Additionally, I have reported this decision to the OSHK Executive Committee and put forward several recommendations for their follow-up.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Open-source and open tech gatherings do not come easily, and I hope everyone will cherish them together. We do not wish to impose excessive restrictions on our events, but if the situation does not improve, we will consider introducing additional measures to ensure that those who genuinely wish to participate can enjoy every meetup.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Thank you all for your support and understanding.&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;OSHK President&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;Sammy Fung&lt;/p&gt;
+
+
+
+&lt;p class="wp-block-paragraph"&gt;December 15, 2026&lt;/p&gt;
+</content><category term="Open Source Hong Kong" scheme="source" label="Open Source Hong Kong" /><category term="opensource-hk" scheme="source_id" label="opensource-hk" /><category term="events" label="events" /><category term="open-source" label="open-source" /></entry><entry><title>OSHK Dec Meetup 2026 – Building AI Agents in Practice</title><link href="https://opensource.hk/oshk-dec-meetup-2026-building-ai-agents-in-practice/" rel="alternate" type="text/html" /><id>opensource-hk-1285490386b720e8</id><updated>2026-11-25T07:19:18Z</updated><summary type="text">Let’s bring the open-source community together to wrap up 2026 with an evening of sharing, conversations, and connections.</summary><content type="html">
 &lt;p class="wp-block-paragraph"&gt;Let’s bring the open-source community together to wrap up 2026 with an evening of sharing, conversations, and connections.&lt;/p&gt;
 
 
